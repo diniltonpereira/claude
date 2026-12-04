@@ -1,0 +1,18 @@
+etiqueta: eBook grátis
+livro: "Contra a Maré: a jornada de 40 dias de quem se recusa a viver na média"
+capa:
+  imagem: ../../ferramentas/capas/contra-a-mare.jpg
+  titulo: "Contra a Maré de graça no Kindle"
+  subtitulo: "Só de 16 a 18 de dezembro"
+slides:
+- titulo: "40 dias, 8 movimentos"
+  texto: "Mente, compromisso, amor, atitude, prioridades, mudança, perseverança e os inimigos da águia."
+- titulo: "Uma leitura por dia"
+  texto: "Texto bíblico, histórias reais e um desafio prático para colocar em ação o que foi lido."
+- titulo: "Como baixar"
+  texto: "Busque “Contra a Maré Dinilton” na Amazon e baixe por R$ 0,00. Não precisa ter Kindle: o app é gratuito."
+- titulo: "Um pedido"
+  texto: "Leu e gostou? Deixe sua avaliação na Amazon. Ela ajuda o livro a chegar a mais gente."
+fechamento:
+  titulo: "Marque quem precisa ler"
+  texto: "Promoção válida de 16 a 18/12."

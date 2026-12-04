@@ -1,0 +1,22 @@
+etiqueta: Lançamento
+livro: "Contra a Maré: a jornada de 40 dias de quem se recusa a viver na média"
+capa:
+  imagem: ../../ferramentas/capas/contra-a-mare.jpg
+  titulo: "Chegou: Contra a Maré"
+  subtitulo: "Disponível no Kindle"
+slides:
+- chamada: "8 MOVIMENTOS, 40 DIAS"
+  titulo: "1. A maré começa na mente"
+  texto: "2. O seu compromisso · 3. Amor que vai além · 4. Visão além da maioria: Josué e Calebe"
+- chamada: "8 MOVIMENTOS, 40 DIAS"
+  titulo: "5. O que vem em primeiro lugar"
+  texto: "6. Contra o conformismo · 7. Vencendo a monotonia · 8. Os inimigos da águia: a queda de Sansão"
+- chamada: "CADA DIA"
+  titulo: "Leitura curta, texto bíblico e um desafio prático"
+  texto: "A seção “Contra a maré hoje” é o coração de cada dia. De 10 a 15 minutos de leitura."
+- chamada: "NÃO REME SOZINHO"
+  titulo: "Faça em dupla, em célula ou na igreja"
+  texto: "A jornada rende mais com um parceiro de caminhada."
+fechamento:
+  titulo: "Você não foi feito para a média"
+  texto: "eBook no Kindle por R$ 24,90, também no Kindle Unlimited."

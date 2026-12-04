@@ -1,0 +1,18 @@
+etiqueta: Desafio de janeiro
+livro: "Contra a Maré: a jornada de 40 dias de quem se recusa a viver na média"
+capa:
+  imagem: ../../ferramentas/capas/contra-a-mare.jpg
+  titulo: "Comece 2027 contra a maré"
+  subtitulo: "40 dias, de janeiro a fevereiro"
+slides:
+- titulo: "Uma leitura por dia"
+  texto: "De 10 a 15 minutos, de preferência pela manhã, antes do celular."
+- titulo: "Faça os exercícios"
+  texto: "“Contra a maré hoje” é o coração de cada dia. Tenha um caderno só para a jornada."
+- titulo: "Perdeu um dia? Siga em frente"
+  texto: "Não recomece do zero. Retome do dia em que parou."
+- titulo: "Não reme sozinho"
+  texto: "Faça com um parceiro, sua célula ou sua igreja. O Guia para Grupos tem 8 encontros: saiba mais em diniltonpereira.com.br."
+fechamento:
+  titulo: "Quem vai com você?"
+  texto: "Marque seu parceiro de jornada nos comentários."
