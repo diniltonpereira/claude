@@ -46,6 +46,8 @@ def publicar_post(cli: InstagramClient, post: P.Post) -> str:
         for f in filhos:
             cli.wait_ready(f, timeout_s=120, every_s=5)
         cid = cli.carousel_container(filhos, post.texto)
+    elif post.tipo == "story":
+        cid = cli.story_container(P.url_publica(post, post.midia[0]))
     elif post.tipo == "reel":
         capa = P.url_publica(post, post.capa) if post.capa else None
         cid = cli.reel_container(P.url_publica(post, post.midia[0]), post.texto, cover_url=capa)

@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 POSTS_DIR = ROOT / "posts"
 STATE_FILE = ROOT / "state" / "publicados.json"
 
-TIPOS = {"imagem", "carrossel", "reel"}
+TIPOS = {"imagem", "carrossel", "reel", "story"}
 STATUS = {"rascunho", "agendado", "aguardando_video"}
 IMG_EXT = {".jpg", ".jpeg"}
 VID_EXT = {".mp4", ".mov"}
@@ -98,6 +98,8 @@ def validar(post: Post) -> list[str]:
         erros.append("post de imagem precisa de exatamente 1 arquivo")
     if post.tipo == "carrossel" and not 2 <= n <= 10:
         erros.append(f"carrossel precisa de 2 a 10 arquivos (tem {n})")
+    if post.tipo == "story" and n != 1:
+        erros.append("story precisa de exatamente 1 imagem (um post.yml por story)")
     if post.tipo == "reel" and n != 1:
         erros.append("Reel precisa de exatamente 1 vídeo")
 
@@ -118,7 +120,10 @@ def validar(post: Post) -> list[str]:
         with Image.open(arq) as im:
             w, h = im.size
         r = w / h
-        if not 0.8 - 0.005 <= r <= 1.91 + 0.005:
+        if post.tipo == "story":
+            if abs(r - 9 / 16) > 0.02:
+                erros.append(f"{nome}: story precisa de proporção 9:16 (tem {w}x{h})")
+        elif not 0.8 - 0.005 <= r <= 1.91 + 0.005:
             erros.append(f"{nome}: proporção {w}x{h} fora do intervalo 4:5 a 1,91:1")
         if w > 1440:
             erros.append(f"{nome}: largura {w}px acima de 1440px")
