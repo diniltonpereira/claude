@@ -1,0 +1,51 @@
+name: Baixar mídia externa dos posts
+
+on:
+  push:
+    branches: [main]
+    paths: ["instagram/posts/**/baixar.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: instagram
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: instagram/requirements.txt
+
+      - run: pip install -r requirements.txt
+
+      - name: Baixar arquivos e liberar os posts
+        run: python ferramentas/baixar_midia.py
+
+      - name: Validar
+        run: python -m publisher validar
+
+      - name: Gravar no repositório
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain posts/)" ]; then
+            git config user.name "publicador-instagram"
+            git config user.email "publicador@users.noreply.github.com"
+            git add posts/
+            git commit -m "Baixa mídia externa e agenda os posts"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
