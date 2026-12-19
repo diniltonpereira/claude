@@ -15,7 +15,7 @@ Cópias em JPG. Os originais em PNG ficam na galeria do Kairogen (links abaixo, 
 
 | Arquivo | Plano | Fichas usadas como referência | Original |
 |---|---|---|---|
-| plano-8-1.jpg | O casal sobe as escadarias do Templo (Z-Image Turbo, 1280×720, sem referência) | nenhuma | a6ab1a06-8401-4257-a955-7d57c1c45c16.png |
+| plano-8-1.jpg | O casal sobe as escadarias do Templo (Seedream V4.5) | Maria, José | e70b5a21-6f69-4207-b6df-097b983a95c2.jpg |
 | plano-8-2.jpg | Círculo dos mestres, Jesus sentado no chão | Jesus, mestres | 24e2d168-f133-4510-8b7e-5f7c6baa117d.png |
 | plano-8-3.jpg | Mestre pergunta, Jesus responde | Jesus, mestres | b3f679a3-3b78-4f20-9c41-e96f13695592.png |
 | plano-8-4.jpg | Mestres se entreolham, admirados | mestres | a417a955-5898-471e-9d4f-0e279918ec6f.png |
@@ -29,4 +29,4 @@ Cópias em JPG. Os originais em PNG ficam na galeria do Kairogen (links abaixo, 
 
 - Plano 8.7: a mulher de costas saiu com véu listrado, e não com o véu azul-acinzentado de Maria. Foi gerado antes de passarmos a ficha de Maria como referência. Pode ser refeito com a ficha dela, ou o enquadramento pode ser cortado na edição.
 - Plano 8.5: Jesus aparece ainda sentado, apoiado para se levantar, e não já de pé. Na animação, dá para usar esse quadro como começo do movimento.
-- Plano 8.1: gerado no Z-Image Turbo, que não aceita fichas como referência. As cores de Maria e José batem com as fichas, mas o casal aparece de costas (o roteiro pede de baixo para cima, de frente), José está com calça e botas (anacrônico) e o traço é mais liso que o dos outros planos. A resolução também é menor (1280×720). Bom como provisório; o ideal é refazer no Seedream com as fichas (3 créditos).
+- Plano 8.1: refeito no Seedream V4.5 com as fichas de Maria e José. Substitui a versão provisória do Z-Image Turbo (a6ab1a06-8401-4257-a955-7d57c1c45c16.png). Ajustes que ainda podem ser feitos: o portão saiu com dois medalhões com rostos humanos, que não existiam no Templo (a arte judaica do Templo não usava figuras humanas), e o casal aparece de costas, não de frente. Os medalhões podem ser apagados numa edição da imagem.
