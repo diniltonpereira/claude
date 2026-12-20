@@ -35,6 +35,7 @@ class Post:
     legenda: str
     hashtags: list[str] = field(default_factory=list)
     capa: str | None = None
+    ia: bool = False   # rótulo "Informações de IA" do Instagram (só vale na criação do post)
 
     @property
     def texto(self) -> str:
@@ -68,6 +69,7 @@ def carregar(pasta: Path) -> Post:
         legenda=str(dados.get("legenda", "")),
         hashtags=[str(h) for h in (dados.get("hashtags") or [])],
         capa=dados.get("capa"),
+        ia=bool(dados.get("ia", False)),
     )
 
 

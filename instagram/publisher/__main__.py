@@ -50,7 +50,8 @@ def publicar_post(cli: InstagramClient, post: P.Post) -> str:
         cid = cli.story_container(P.url_publica(post, post.midia[0]))
     elif post.tipo == "reel":
         capa = P.url_publica(post, post.capa) if post.capa else None
-        cid = cli.reel_container(P.url_publica(post, post.midia[0]), post.texto, cover_url=capa)
+        cid = cli.reel_container(P.url_publica(post, post.midia[0]), post.texto, cover_url=capa,
+                                  ia=post.ia)
     else:
         raise InstagramError(f"tipo desconhecido: {post.tipo}")
     cli.wait_ready(cid, timeout_s=600 if post.tipo == "reel" else 120,

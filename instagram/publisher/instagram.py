@@ -68,10 +68,13 @@ class InstagramClient:
         return self._call("POST", f"{self.ig}/media", media_type="STORIES",
                           image_url=image_url)["id"]
 
-    def reel_container(self, video_url: str, caption: str, cover_url: str | None = None) -> str:
+    def reel_container(self, video_url: str, caption: str, cover_url: str | None = None,
+                       ia: bool = False) -> str:
         p = {"media_type": "REELS", "video_url": video_url, "caption": caption}
         if cover_url:
             p["cover_url"] = cover_url
+        if ia:
+            p["is_ai_generated"] = "true"
         return self._call("POST", f"{self.ig}/media", **p)["id"]
 
     def wait_ready(self, container_id: str, timeout_s: int = 600, every_s: int = 15) -> None:
