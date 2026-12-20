@@ -39,8 +39,7 @@ está em `geracoes.tsv`. O lote custou 215 créditos (46 imagens).
 
 ### Pontos a corrigir antes da edição final
 
-- **2.1 (mapa):** geografia errada e texto embutido com erro ("JUDBIA"), templo em estilo grego.
-  Melhor montar o mapa na edição, com texto em português, ou gerar de novo.
+- **2.1 (mapa):** refeito por código, sem créditos, sobre o pergaminho do plano 1.4 e com os nomes em português. A pasta `mapa-2-1/` tem o script (`gerar_mapa.py`), o mapa sem a rota (`base.png`) e só a rota em fundo transparente (`rota.png`), para animar a linha pontilhada e o contador "≈ 130 km" na edição.
 - **4.1 e 5.3:** refeitos. A primeira versão tinha o Templo com frontão grego (e uma cruz no topo, no 5.3). Agora o santuário é um bloco alto de pedra clara, de teto plano e porta dourada, sobre a grande plataforma.
 - **2.3:** o portão lembra o Portão de Damasco, da época otomana (anacronismo leve).
 - **1.3, 3.1 e 6.3:** têm moldura ou barras pretas nas bordas; cortar na edição.
