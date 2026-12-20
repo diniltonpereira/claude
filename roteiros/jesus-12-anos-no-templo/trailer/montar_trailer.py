@@ -114,7 +114,7 @@ def png_fim(saida):
     d.text((W / 2, 850), "DO MEU PAI", font=fonte("FreeSerifBold.ttf", 130), fill=claro, anchor="mm")
     d.text((W / 2, 990), "Lucas 2:41-52", font=fonte("FreeSerifItalic.ttf", 62), fill=ouro, anchor="mm")
     d.text((W / 2, 1230), "Filme completo", font=fonte("FreeSansBold.ttf", 66), fill=claro, anchor="mm")
-    d.text((W / 2, 1320), "link na bio", font=fonte("FreeSans.ttf", 60), fill=claro, anchor="mm")
+    d.text((W / 2, 1320), "no perfil @diniltonpereira", font=fonte("FreeSans.ttf", 56), fill=claro, anchor="mm")
     d.text((W / 2, 1720), "Produção com IA", font=fonte("FreeSans.ttf", 40), fill=(200, 200, 210), anchor="mm")
     im.save(saida, quality=95)
 
