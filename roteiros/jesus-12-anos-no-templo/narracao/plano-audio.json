@@ -1,0 +1,186 @@
+[
+ {
+  "cena": 1,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Você já se perdeu dos seus pais? Ou já viu seus pais preocupados de verdade com você? Há uns dois mil anos, um menino de 12 anos ficou três dias longe da família, numa cidade cheia de gente. Esse menino se chamava Jesus.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena01-narrador-1.mp3"
+ },
+ {
+  "cena": 2,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Todos os anos, José e Maria saíam de Nazaré, uma vila pequena na Galileia, e caminhavam até Jerusalém. Eram mais de cem quilômetros a pé, de quatro a cinco dias de estrada. O motivo era a Páscoa, a festa que lembrava quando Deus libertou o povo de Israel da escravidão no Egito. Gente de todo canto ia para Jerusalém, e a cidade ficava lotada. Ninguém viajava sozinho. Aldeias inteiras iam juntas, em caravanas, para se proteger. Era como uma excursão gigante, e os adolescentes passavam o dia andando com os primos e os amigos. Guarde esse detalhe. Ele vai ser importante.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena02-narrador-1.mp3"
+ },
+ {
+  "cena": 3,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Naquela época, um menino judeu de 12 anos já estava perto de ser tratado como adulto na fé. Ele estudava as Escrituras, decorava textos e aprendia a fazer perguntas, que era o jeito de aprender. Jesus tinha exatamente 12 anos quando esta história aconteceu.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena03-narrador-1.mp3"
+ },
+ {
+  "cena": 4,
+  "quem": "JESUS",
+  "tom": "baixinho, para si",
+  "texto": "A casa de Deus…",
+  "voz": "DDQwwYQ5htFHhLVJu0HS",
+  "arquivo": "cena04-jesus-1.mp3"
+ },
+ {
+  "cena": 4,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "A festa durou cerca de uma semana. E Jesus não tirava os olhos do Templo.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena04-narrador-1.mp3"
+ },
+ {
+  "cena": 5,
+  "quem": "MARIA",
+  "tom": "ajeitando um saco no burro",
+  "texto": "José, cadê o Jesus?",
+  "voz": "yUo7PhMxQWzfOzdZQPPd",
+  "arquivo": "cena05-maria-1.mp3"
+ },
+ {
+  "cena": 5,
+  "quem": "JOSÉ",
+  "tom": "sorrindo, apontando a caravana ao longe",
+  "texto": "Deve estar lá na frente, com os primos. Você conhece esse menino, conversa com todo mundo.",
+  "voz": "8i5yN8T4ARKzHPMD7vc0",
+  "arquivo": "cena05-jose-1.mp3"
+ },
+ {
+  "cena": 5,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Lembra do detalhe da caravana? José e Maria acharam que Jesus estava com os parentes. Ninguém fez nada errado de propósito. Foi um desencontro.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena05-narrador-1.mp3"
+ },
+ {
+  "cena": 6,
+  "quem": "MARIA",
+  "tom": "",
+  "texto": "Vocês viram o Jesus? Ele estava com vocês?",
+  "voz": "yUo7PhMxQWzfOzdZQPPd",
+  "arquivo": "cena06-maria-1.mp3"
+ },
+ {
+  "cena": 6,
+  "quem": "TIA",
+  "tom": "balançando a cabeça",
+  "texto": "Achei que estava com vocês…",
+  "voz": "vaUNRox0Fkrt1eZUaJUB",
+  "arquivo": "cena06-tia-1.mp3"
+ },
+ {
+  "cena": 6,
+  "quem": "JOSÉ",
+  "tom": "firme, segurando a mão dela",
+  "texto": "Vamos voltar. Agora.",
+  "voz": "8i5yN8T4ARKzHPMD7vc0",
+  "arquivo": "cena06-jose-1.mp3"
+ },
+ {
+  "cena": 7,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Pense em como estava o coração deles. Uma cidade cheia de gente estranha, e o filho que Deus tinha confiado a eles sumido. Pai e mãe sentem isso de verdade. A preocupação dos pais é uma forma de amor.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena07-narrador-1.mp3"
+ },
+ {
+  "cena": 8,
+  "quem": "MESTRE 1",
+  "tom": "curioso",
+  "texto": "E por que você acha que o profeta escreveu assim?",
+  "voz": "zoe2cQFqDDW4DteHDEWI",
+  "arquivo": "cena08-mestre1-1.mp3"
+ },
+ {
+  "cena": 8,
+  "quem": "JESUS",
+  "tom": "pensativo, com respeito",
+  "texto": "Posso responder com outra pergunta, mestre?",
+  "voz": "DDQwwYQ5htFHhLVJu0HS",
+  "arquivo": "cena08-jesus-1.mp3"
+ },
+ {
+  "cena": 8,
+  "quem": "MESTRE 2",
+  "tom": "baixinho, para outro",
+  "texto": "De onde esse menino tirou tanto entendimento?",
+  "voz": "Hsrdp9vv51A8JfLqfIH8",
+  "arquivo": "cena08-mestre2-1.mp3"
+ },
+ {
+  "cena": 8,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Repare: Jesus não estava dando aula para os mestres. Ele estava ouvindo e fazendo perguntas. E todos ficavam admirados com o que ele entendia.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena08-narrador-1.mp3"
+ },
+ {
+  "cena": 8,
+  "quem": "MARIA",
+  "tom": "voz embargada, sem gritar",
+  "texto": "Filho… por que você fez isso com a gente? Seu pai e eu procuramos você por toda parte. Estávamos desesperados.",
+  "voz": "yUo7PhMxQWzfOzdZQPPd",
+  "arquivo": "cena08-maria-1.mp3"
+ },
+ {
+  "cena": 8,
+  "quem": "JESUS",
+  "tom": "com carinho",
+  "texto": "Por que vocês me procuravam? Vocês não sabiam que eu precisava estar na casa do meu Pai?",
+  "voz": "DDQwwYQ5htFHhLVJu0HS",
+  "arquivo": "cena08-jesus-2.mp3"
+ },
+ {
+  "cena": 8,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Essa é a primeira frase de Jesus registrada na Bíblia. Ele já sabia quem era: o Filho de Deus. E diz a Bíblia que José e Maria não entenderam o que ele quis dizer.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena08-narrador-2.mp3"
+ },
+ {
+  "cena": 9,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Agora pare e pense. Jesus sabia mais que os mestres. Ele tinha razão no que disse. Ele era o Filho de Deus. Então, o que ele fez? A Bíblia responde: \"Ele voltou com eles para Nazaré e era obediente a eles.\" Ele não discutiu nem saiu batendo a porta. Ele não disse \"vocês não me entendem\". Ele foi para casa com os pais.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena09-narrador-1.mp3"
+ },
+ {
+  "cena": 10,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "E Maria guardava tudo aquilo no coração. Jesus foi crescendo em sabedoria, em tamanho e em graça, diante de Deus e das pessoas. O Filho de Deus aprendeu o ofício com José, ajudou em casa e respeitou os pais durante anos, até chegar a hora da sua missão.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena10-narrador-1.mp3"
+ },
+ {
+  "cena": 11,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Talvez você também tenha momentos em que acha que tem razão e seus pais não entendem. Jesus passou por isso. E ele nos mostrou um caminho: Ouvir, como ele ouvia os mestres. Explicar com calma, como ele respondeu à mãe. Voltar e confiar, como ele voltou para casa. Respeitar os pais não é deixar de pensar. É saber como falar, e saber que o amor deles também se mostra na preocupação. A Bíblia diz: \"Honre seu pai e sua mãe.\" É o primeiro mandamento que vem com uma promessa. E se em algum momento a sua casa estiver difícil demais, procure um adulto de confiança para conversar. Você não está sozinho.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena11-narrador-1.mp3"
+ },
+ {
+  "cena": 12,
+  "quem": "NARRADOR",
+  "tom": "",
+  "texto": "Na próxima vez que seus pais se preocuparem com você… lembre-se de que até Jesus voltou para casa.",
+  "voz": "oQtRiHTYSl1XeCm4tuUw",
+  "arquivo": "cena12-narrador-1.mp3"
+ }
+]
