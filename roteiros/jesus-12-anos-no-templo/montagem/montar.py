@@ -123,9 +123,11 @@ def cartelas():
     im = Image.open(os.path.join(IMG, "plano-12-2.jpg")).convert("RGB").resize((2560, 1440))
     d = ImageDraw.Draw(im)
     claro = (240, 232, 210)
-    centro(d, 560, "Lucas 2:41-52", f("FreeSerifBold.ttf", 140), claro)
-    centro(d, 760, "Na Casa do Meu Pai", f("FreeSerifItalic.ttf", 80), claro)
-    centro(d, 880, "Um documentário animado sobre respeito aos pais", f("FreeSerif.ttf", 56), claro)
+    centro(d, 440, "Lucas 2:41-52", f("FreeSerifBold.ttf", 140), claro)
+    centro(d, 630, "Na Casa do Meu Pai", f("FreeSerifItalic.ttf", 80), claro)
+    centro(d, 745, "Um documentário animado sobre respeito aos pais", f("FreeSerif.ttf", 56), claro)
+    centro(d, 930, "Produção com IA", f("FreeSerif.ttf", 56), claro)
+    centro(d, 1030, "Editor: Dinilton Pereira Costa", f("FreeSerif.ttf", 56), claro)
     im.save(os.path.join(CART, "12-2.jpg"), quality=95)
 
 
