@@ -46,7 +46,13 @@ PLANOS = [
     ("11-1", 15, "fixo"), ("11-2", 20, "fixo"), ("11-3", 15, "in-lento"),
     ("12-1", 15, "clipe"), ("12-2", 8, "fixo"),
 ]
-CLIPES = {"8-7": "clipe-8-7.mp4", "9-3": "clipe-9-3.mp4", "12-1": "clipe-12-1.mp4"}
+CLIPES = {"8-7": "clipe-8-7.mp4", "9-3": "clipe-9-3.mp4", "12-1": "clipe-12-1.mp4",
+          "8-2": "teste-8-2-minimax.mp4"}
+# clipes animados no MiniMax: imagens/clipes/minimax/clipe-<plano>.mp4 (entram automaticamente)
+_MM = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "imagens", "clipes", "minimax")
+for _f in sorted(os.listdir(_MM)) if os.path.isdir(_MM) else []:
+    if _f.startswith("clipe-") and _f.endswith(".mp4"):
+        CLIPES.setdefault(_f[6:-4], os.path.join("minimax", _f))
 CARTELAS = {"1-4", "11-1", "11-2", "12-2"}
 
 # arquivo de áudio -> plano em que começa (com um pequeno respiro depois do corte)
@@ -169,10 +175,19 @@ def segmento(q, k):
         return saida
     d = q["dur"] + XF
     n = int(math.ceil(d * FPS))
-    if q["mov"] == "clipe":
+    if q["plano"] in CLIPES:
         src = os.path.join(IMG, "clipes", CLIPES[q["plano"]])
-        vf = (f"scale={W}:{H}:flags=lanczos,fps={FPS},"
-              f"tpad=stop_mode=clone:stop_duration={d},trim=duration={d},setsar=1,format=yuv420p")
+        dur_clipe = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                          "-of", "csv=p=0", src], capture_output=True, text=True).stdout)
+        # desacelera um pouco o clipe (até 1,4x) e, se ainda faltar tempo, segura o último quadro;
+        # um zoom lento contínuo por cima evita que o quadro segurado pareça congelado
+        lento = max(1.0, min(1.4, d / dur_clipe))
+        vf = (f"setpts={lento:.3f}*PTS,fps={FPS},"
+              f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
+              f"tpad=stop_mode=clone:stop_duration={d},trim=duration={d},"
+              f"scale={2*W}:{2*H}:flags=lanczos,"
+              f"zoompan=z='1+0.05*in/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
+              f"setsar=1,format=yuv420p")
         run(["ffmpeg", "-v", "error", "-y", "-i", src, "-vf", vf, "-an", "-frames:v", str(n),
              "-c:v", "libx264", "-preset", "medium", "-crf", "19", saida])
         return saida
