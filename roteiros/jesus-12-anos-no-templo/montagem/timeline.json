@@ -1,0 +1,463 @@
+{
+ "duracao": 608.0,
+ "planos": [
+  {
+   "plano": "1-1",
+   "ini": 0.0,
+   "dur": 5.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "1-2",
+   "ini": 5.0,
+   "dur": 12,
+   "mov": "sobe"
+  },
+  {
+   "plano": "1-3",
+   "ini": 17.0,
+   "dur": 15,
+   "mov": "dir"
+  },
+  {
+   "plano": "1-4",
+   "ini": 32.0,
+   "dur": 8.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "2-1",
+   "ini": 40.0,
+   "dur": 15,
+   "mov": "mapa"
+  },
+  {
+   "plano": "2-2",
+   "ini": 55.0,
+   "dur": 15,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "2-3",
+   "ini": 70.0,
+   "dur": 15,
+   "mov": "dir"
+  },
+  {
+   "plano": "2-4",
+   "ini": 85.0,
+   "dur": 25.0,
+   "mov": "esq"
+  },
+  {
+   "plano": "3-1",
+   "ini": 110.0,
+   "dur": 20,
+   "mov": "in"
+  },
+  {
+   "plano": "3-2",
+   "ini": 130.0,
+   "dur": 20,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "4-1",
+   "ini": 150.0,
+   "dur": 10,
+   "mov": "desce"
+  },
+  {
+   "plano": "4-2",
+   "ini": 160.0,
+   "dur": 8,
+   "mov": "dir"
+  },
+  {
+   "plano": "4-3",
+   "ini": 168.0,
+   "dur": 10.0,
+   "mov": "sobe"
+  },
+  {
+   "plano": "4-4",
+   "ini": 178.0,
+   "dur": 7.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "4-5a",
+   "ini": 185.0,
+   "dur": 5,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "4-5b",
+   "ini": 190.0,
+   "dur": 5,
+   "mov": "esq"
+  },
+  {
+   "plano": "4-5c",
+   "ini": 195.0,
+   "dur": 5,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "5-1",
+   "ini": 200.0,
+   "dur": 8.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "5-2a",
+   "ini": 208.0,
+   "dur": 6.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "5-2b",
+   "ini": 214.0,
+   "dur": 6,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "5-3",
+   "ini": 220.0,
+   "dur": 10.0,
+   "mov": "out"
+  },
+  {
+   "plano": "5-4",
+   "ini": 230.0,
+   "dur": 20,
+   "mov": "in"
+  },
+  {
+   "plano": "6-1",
+   "ini": 250.0,
+   "dur": 8.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "6-2",
+   "ini": 258.0,
+   "dur": 12.0,
+   "mov": "dir"
+  },
+  {
+   "plano": "6-3",
+   "ini": 270.0,
+   "dur": 8.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "6-4",
+   "ini": 278.0,
+   "dur": 10,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "6-5",
+   "ini": 288.0,
+   "dur": 12,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "7-1",
+   "ini": 300.0,
+   "dur": 10,
+   "mov": "esq"
+  },
+  {
+   "plano": "7-2",
+   "ini": 310.0,
+   "dur": 10,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "7-3",
+   "ini": 320.0,
+   "dur": 10.0,
+   "mov": "out"
+  },
+  {
+   "plano": "7-4",
+   "ini": 330.0,
+   "dur": 20,
+   "mov": "in"
+  },
+  {
+   "plano": "8-1",
+   "ini": 350.0,
+   "dur": 8,
+   "mov": "sobe"
+  },
+  {
+   "plano": "8-2",
+   "ini": 358.0,
+   "dur": 12.0,
+   "mov": "in"
+  },
+  {
+   "plano": "8-3",
+   "ini": 370.0,
+   "dur": 8.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "8-4",
+   "ini": 378.0,
+   "dur": 12,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "8-5",
+   "ini": 390.0,
+   "dur": 8.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "8-6",
+   "ini": 398.0,
+   "dur": 10.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "8-7",
+   "ini": 408.0,
+   "dur": 12.0,
+   "mov": "clipe"
+  },
+  {
+   "plano": "8-8",
+   "ini": 420.0,
+   "dur": 15.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "9-1",
+   "ini": 435.0,
+   "dur": 15,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "9-2",
+   "ini": 450.0,
+   "dur": 8,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "9-3",
+   "ini": 458.0,
+   "dur": 10,
+   "mov": "clipe"
+  },
+  {
+   "plano": "9-4",
+   "ini": 468.0,
+   "dur": 17.0,
+   "mov": "sobe"
+  },
+  {
+   "plano": "10-1",
+   "ini": 485.0,
+   "dur": 12,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "10-2",
+   "ini": 497.0,
+   "dur": 10,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "10-3",
+   "ini": 507.0,
+   "dur": 10,
+   "mov": "in"
+  },
+  {
+   "plano": "10-4",
+   "ini": 517.0,
+   "dur": 8,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "10-5",
+   "ini": 525.0,
+   "dur": 10.0,
+   "mov": "dir"
+  },
+  {
+   "plano": "11-1",
+   "ini": 535.0,
+   "dur": 15,
+   "mov": "fixo"
+  },
+  {
+   "plano": "11-2",
+   "ini": 550.0,
+   "dur": 20,
+   "mov": "fixo"
+  },
+  {
+   "plano": "11-3",
+   "ini": 570.0,
+   "dur": 15.0,
+   "mov": "in-lento"
+  },
+  {
+   "plano": "12-1",
+   "ini": 585.0,
+   "dur": 15,
+   "mov": "clipe"
+  },
+  {
+   "plano": "12-2",
+   "ini": 600.0,
+   "dur": 8,
+   "mov": "fixo"
+  }
+ ],
+ "falas": [
+  {
+   "arquivo": "cena01-narrador-1.mp3",
+   "ini": 5.8,
+   "dur": 15.151,
+   "plano": "1-2"
+  },
+  {
+   "arquivo": "cena02-narrador-1.mp3",
+   "ini": 40.8,
+   "dur": 40.594,
+   "plano": "2-1"
+  },
+  {
+   "arquivo": "cena03-narrador-1.mp3",
+   "ini": 110.8,
+   "dur": 17.633,
+   "plano": "3-1"
+  },
+  {
+   "arquivo": "cena04-jesus-1.mp3",
+   "ini": 178.8,
+   "dur": 1.489,
+   "plano": "4-4"
+  },
+  {
+   "arquivo": "cena04-narrador-1.mp3",
+   "ini": 185.8,
+   "dur": 5.564,
+   "plano": "4-5a"
+  },
+  {
+   "arquivo": "cena05-maria-1.mp3",
+   "ini": 208.8,
+   "dur": 1.959,
+   "plano": "5-2a"
+  },
+  {
+   "arquivo": "cena05-jose-1.mp3",
+   "ini": 214.8,
+   "dur": 5.642,
+   "plano": "5-2b"
+  },
+  {
+   "arquivo": "cena05-narrador-1.mp3",
+   "ini": 230.8,
+   "dur": 8.986,
+   "plano": "5-4"
+  },
+  {
+   "arquivo": "cena06-maria-1.mp3",
+   "ini": 258.8,
+   "dur": 3.474,
+   "plano": "6-2"
+  },
+  {
+   "arquivo": "cena06-tia-1.mp3",
+   "ini": 270.8,
+   "dur": 1.959,
+   "plano": "6-3"
+  },
+  {
+   "arquivo": "cena06-jose-1.mp3",
+   "ini": 278.8,
+   "dur": 2.038,
+   "plano": "6-4"
+  },
+  {
+   "arquivo": "cena07-narrador-1.mp3",
+   "ini": 330.8,
+   "dur": 14.106,
+   "plano": "7-4"
+  },
+  {
+   "arquivo": "cena08-mestre1-1.mp3",
+   "ini": 370.8,
+   "dur": 3.318,
+   "plano": "8-3"
+  },
+  {
+   "arquivo": "cena08-jesus-1.mp3",
+   "ini": 374.618,
+   "dur": 2.508,
+   "plano": "8-3"
+  },
+  {
+   "arquivo": "cena08-mestre2-1.mp3",
+   "ini": 378.8,
+   "dur": 2.847,
+   "plano": "8-4"
+  },
+  {
+   "arquivo": "cena08-narrador-1.mp3",
+   "ini": 382.147,
+   "dur": 10.266,
+   "plano": "8-4"
+  },
+  {
+   "arquivo": "cena08-maria-1.mp3",
+   "ini": 398.8,
+   "dur": 8.438,
+   "plano": "8-6"
+  },
+  {
+   "arquivo": "cena08-jesus-2.mp3",
+   "ini": 408.8,
+   "dur": 4.833,
+   "plano": "8-7"
+  },
+  {
+   "arquivo": "cena08-narrador-2.mp3",
+   "ini": 420.8,
+   "dur": 11.468,
+   "plano": "8-8"
+  },
+  {
+   "arquivo": "cena09-narrador-1.mp3",
+   "ini": 435.8,
+   "dur": 24.033,
+   "plano": "9-1"
+  },
+  {
+   "arquivo": "cena10-narrador-1.mp3",
+   "ini": 485.8,
+   "dur": 18.286,
+   "plano": "10-1"
+  },
+  {
+   "arquivo": "cena11-narrador-1.mp3",
+   "ini": 535.8,
+   "dur": 41.718,
+   "plano": "11-1"
+  },
+  {
+   "arquivo": "cena12-narrador-1.mp3",
+   "ini": 585.8,
+   "dur": 6.922,
+   "plano": "12-1"
+  }
+ ]
+}
