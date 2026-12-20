@@ -30,3 +30,20 @@ Cópias em JPG. Os originais em PNG ficam na galeria do Kairogen (links abaixo, 
 - Plano 8.7: a mulher de costas saiu com véu listrado, e não com o véu azul-acinzentado de Maria. Foi gerado antes de passarmos a ficha de Maria como referência. Pode ser refeito com a ficha dela, ou o enquadramento pode ser cortado na edição.
 - Plano 8.5: Jesus aparece ainda sentado, apoiado para se levantar, e não já de pé. Na animação, dá para usar esse quadro como começo do movimento.
 - Plano 8.1: refeito no Seedream V4.5 com as fichas de Maria e José (original e70b5a21-6f69-4207-b6df-097b983a95c2.jpg). Depois, uma edição em 2K trocou os dois medalhões com rostos humanos do portão por painéis lisos de pedra, já que o Templo não tinha imagens de pessoas. O casal continua de costas, subindo em direção ao portão.
+
+## Filme completo (lote final)
+
+Todas as cenas (1 a 12) têm imagem: 53 planos. Visão geral em `folha-de-contato.jpg`.
+O registro de cada plano do lote final (generation_id, modelo, créditos e link do original)
+está em `geracoes.tsv`. O lote custou 215 créditos (46 imagens).
+
+### Pontos a corrigir antes da edição final
+
+- **2.1 (mapa):** geografia errada e texto embutido com erro ("JUDBIA"), templo em estilo grego.
+  Melhor montar o mapa na edição, com texto em português, ou gerar de novo.
+- **4.1 e 5.3:** o Templo aparece com frontão grego (tipo Partenon). Anacronismo visível em plano aberto.
+- **2.3:** o portão lembra o Portão de Damasco, da época otomana (anacronismo leve).
+- **1.3, 3.1 e 6.3:** têm moldura ou barras pretas nas bordas; cortar na edição.
+- **2.4:** vários meninos parecidos com Jesus.
+- **8.5:** Jesus ainda sentado (usar como início do movimento).
+- **1.4, 11.2 e 12.2:** são fundos vazios de propósito (título, palavras-chave e créditos).
