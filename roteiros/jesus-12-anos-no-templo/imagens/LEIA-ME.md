@@ -41,7 +41,7 @@ está em `geracoes.tsv`. O lote custou 215 créditos (46 imagens).
 
 - **2.1 (mapa):** geografia errada e texto embutido com erro ("JUDBIA"), templo em estilo grego.
   Melhor montar o mapa na edição, com texto em português, ou gerar de novo.
-- **4.1 e 5.3:** o Templo aparece com frontão grego (tipo Partenon). Anacronismo visível em plano aberto.
+- **4.1 e 5.3:** refeitos. A primeira versão tinha o Templo com frontão grego (e uma cruz no topo, no 5.3). Agora o santuário é um bloco alto de pedra clara, de teto plano e porta dourada, sobre a grande plataforma.
 - **2.3:** o portão lembra o Portão de Damasco, da época otomana (anacronismo leve).
 - **1.3, 3.1 e 6.3:** têm moldura ou barras pretas nas bordas; cortar na edição.
 - **2.4:** vários meninos parecidos com Jesus.
