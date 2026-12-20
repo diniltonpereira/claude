@@ -14,7 +14,7 @@ com legendas em [`montagem/na-casa-do-meu-pai.srt`](montagem/na-casa-do-meu-pai.
 | `storyboard.md` | 50 planos com enquadramento, câmera, duração e prompt de imagem |
 | `imagens/` | Fichas de personagem e os 53 planos (16:9); `mapa-2-1/` com o mapa em camadas |
 | `imagens/vertical/` | 10 versões 9:16 para Reels, Stories e TikTok |
-| `imagens/clipes/` | Clipes animados dos planos 8.7, 9.3 e 12.1 |
+| `imagens/clipes/` | Clipes animados: 8.7, 9.3 e 12.1 (Seedance) e mais 41 planos (MiniMax, em `minimax/`) |
 | `narracao/` | 23 arquivos de narração e falas, com a prévia completa |
 | `trilha/` | Tema principal e faixa de angústia |
 | `montagem/` | Script de montagem, cartelas, linha do tempo, legendas e o filme |

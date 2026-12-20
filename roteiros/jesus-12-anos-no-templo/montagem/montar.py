@@ -54,6 +54,7 @@ for _f in sorted(os.listdir(_MM)) if os.path.isdir(_MM) else []:
     if _f.startswith("clipe-") and _f.endswith(".mp4"):
         CLIPES.setdefault(_f[6:-4], os.path.join("minimax", _f))
 CARTELAS = {"1-4", "11-1", "11-2", "12-2"}
+CORTE_MANUAL = {"6-3": "1186:706:84:32"}   # w:h:x:y no clipe 1344×768
 
 # arquivo de áudio -> plano em que começa (com um pequeno respiro depois do corte)
 ANCORAS = [
@@ -182,7 +183,15 @@ def segmento(q, k):
         # desacelera um pouco o clipe (até 1,4x) e, se ainda faltar tempo, segura o último quadro;
         # um zoom lento contínuo por cima evita que o quadro segurado pareça congelado
         lento = max(1.0, min(1.4, d / dur_clipe))
-        vf = (f"setpts={lento:.3f}*PTS,fps={FPS},"
+        # corta bordas pretas que algumas imagens de origem tinham
+        det = subprocess.run(["ffmpeg", "-v", "info", "-ss", "1", "-i", src, "-t", "1", "-vf",
+                              "cropdetect=limit=24:round=2", "-f", "null", "-"],
+                             capture_output=True, text=True).stderr
+        achados = [l.split("crop=")[-1].split()[0] for l in det.splitlines() if "crop=" in l]
+        corte = f"crop={achados[-1]}," if achados else ""
+        if q["plano"] in CORTE_MANUAL:   # moldura clara de papel, que o cropdetect não pega
+            corte = f"crop={CORTE_MANUAL[q['plano']]},"
+        vf = (f"{corte}setpts={lento:.3f}*PTS,fps={FPS},"
               f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
               f"tpad=stop_mode=clone:stop_duration={d},trim=duration={d},"
               f"scale={2*W}:{2*H}:flags=lanczos,"
