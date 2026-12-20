@@ -21,7 +21,7 @@ Cópias em JPG. Os originais em PNG ficam na galeria do Kairogen (links abaixo, 
 | plano-8-4.jpg | Mestres se entreolham, admirados | mestres | a417a955-5898-471e-9d4f-0e279918ec6f.png |
 | plano-8-5.jpg | Maria e José chegam ao círculo | Jesus, Maria, José, mestres | addc5e1d-e86b-406a-9bb5-bb8cad2ef31b.png |
 | plano-8-6.jpg | Close de Maria: "Filho, por que você fez isso?" | Maria | 38f4e804-1cad-45ee-afc4-7fb8a82df592.png |
-| plano-8-7.jpg | Close de Jesus: "a casa do meu Pai" | Jesus | 65126f14-be31-4b26-877c-18b306b9d9ff.png |
+| plano-8-7.jpg | Close de Jesus: "a casa do meu Pai" (refeito) | Jesus, Maria | 75ad0f71-39c4-4edd-913b-230d02972bd4.png |
 | plano-8-8.jpg | Os pais sem entender, José com a mão no ombro de Maria | Maria, José | c74f0e77-e37a-45c4-8feb-81c2816a8a51.png |
 
 
