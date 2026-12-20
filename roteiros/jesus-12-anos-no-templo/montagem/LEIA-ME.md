@@ -26,7 +26,7 @@ cerca de 380 MB) é gerada na hora e não vai para o repositório, porque passa 
 2. **Linha do tempo** (`timeline.json`): cada plano dura o tempo do storyboard; cada fala começa no
    plano ligado a ela (lista `ANCORAS`); se uma fala não termina a tempo, o plano espera.
 3. **Movimento de câmera** nas imagens paradas (aproximar, afastar, deslizar, subir), seguindo a
-   coluna "Câmera" do storyboard. Os planos 8.7, 9.3 e 12.1 usam os clipes animados.
+   coluna "Câmera" do storyboard. Todos os planos com cena usam clipes animados (`imagens/clipes/`); ficam parados só título, mapa, 2.2, 9.1, 10.4, 4.5b e as cartelas.
 4. **Transições**: fusão de 0,6 s entre planos e passagem pelo preto entre cenas.
 5. **Som**: tema principal nas cenas 1 a 5 e 8 a 12, faixa de angústia nas cenas 6 e 7; a música
    abaixa sozinha quando alguém fala; volume final normalizado em -16 LUFS (padrão de internet).
