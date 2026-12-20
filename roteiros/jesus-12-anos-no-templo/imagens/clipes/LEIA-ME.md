@@ -13,3 +13,11 @@ Seedance 2.0 Mini, a partir das imagens 16:9 dos planos. Cada clipe: 5 s, 1280×
 Na edição: o roteiro dá mais tempo a esses planos do que 5 s. Dá para segurar o
 último quadro, desacelerar o clipe ou emendar com a imagem parada com zoom lento.
 O 12.1 termina só no céu estrelado, que casa com o plano 12.2 (créditos).
+
+## Teste com MiniMax H3 Lite
+
+| Arquivo | Plano | Créditos | generation_id | Original |
+|---|---|---|---|---|
+| teste-8-2-minimax.mp4 | 8.2 | 11 | 6b27a03e53436bb9f24da116 | https://cdn.kairogen.ai/gallery/videos/6ae0deb63c89fd991299270c/10115517-c61b-49e2-b5f6-e9cc667bcd45.mp4 |
+
+5 s, 1344×768, 24 quadros/s.
