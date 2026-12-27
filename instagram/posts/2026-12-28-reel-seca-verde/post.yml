@@ -4,7 +4,7 @@ status: agendado
 publicar_em: "2026-12-28T19:00:00-03:00"
 midia:
   - video.mp4
-capa: capa.jpg
+ia: true
 legenda: |
   O mato está verde, mas em muitas comunidades do Norte de Minas a água ainda chega de caminhão. É a seca verde.
 
