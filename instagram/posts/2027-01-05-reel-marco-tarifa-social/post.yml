@@ -1,9 +1,10 @@
 titulo: 'Reel Novo Marco: tarifa social'
 tipo: reel
-status: aguardando_video
+status: agendado
 publicar_em: '2027-01-05T19:00:00-03:00'
 midia:
   - video.mp4
+ia: true
 legenda: |
   Tarifa Social de Água e Esgoto: confira se a sua família tem direito.
 
@@ -12,4 +13,6 @@ legenda: |
   A tarifa social protege a família e também o serviço: conta que cabe no bolso reduz a inadimplência. Explico no capítulo 11 do livro Novo Marco Legal do Saneamento. Link na bio.
 
   Fontes: Lei nº 14.898/2024 e ANA.
+
+  Vídeo produzido com IA.
 hashtags: [saneamentobasico, tarifasocial, cadunico, contadeagua, direitosdousuario]
